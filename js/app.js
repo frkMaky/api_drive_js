@@ -4,8 +4,8 @@
       /* exported handleSignoutClick */
 
       // TODO(developer): Set to client ID and API key from the Developer Console
-      const CLIENT_ID = '1085345930233-5fhrkb4gabeojlfsftkro3p3de80vv2d.apps.googleusercontent.com';
-      const API_KEY = 'AIzaSyD54rsm7uP_oo4KOyBKtPpUqPRUvqc42LE';
+      const CLIENT_ID = 'CLIENT-ID';
+      const API_KEY = 'API-KEY';
 
       // Discovery doc URL for APIs used by the quickstart
       const DISCOVERY_DOC = 'https://www.googleapis.com/discovery/v1/apis/drive/v3/rest';
